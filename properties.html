@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Properties | DreamHome</title>
+
+    <!-- Bootstrap -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+            Navbar
+    ========================== -->
+
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+
+                <i class="fa-solid fa-house text-primary"></i>
+
+                Dream<span class="text-primary">Home</span>
+
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#propertyNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="propertyNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="properties.html">
+                            Properties
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="agents.html">
+                            Agents
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ==========================
+            Page Banner
+    ========================== -->
+
+    <section class="bg-primary text-white py-5">
+
+        <div class="container text-center">
+
+            <h1 class="fw-bold">
+
+                Our Properties
+
+            </h1>
+
+            <p>
+
+                Browse premium apartments, villas and commercial spaces.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+            Property Grid
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Property 1 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="Luxury House">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">
+                                $320,000
+                            </h4>
+
+                            <h5>
+                                Luxury Family House
+                            </h5>
+
+                            <p class="text-secondary">
+
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+
+                                New York, USA
+
+                            </p>
+
+                            <ul class="list-unstyled">
+
+                                <li><i class="fa-solid fa-bed text-primary"></i> 4 Bedrooms</li>
+
+                                <li><i class="fa-solid fa-bath text-primary"></i> 3 Bathrooms</li>
+
+                                <li><i class="fa-solid fa-ruler-combined text-primary"></i> 2200 Sqft</li>
+
+                            </ul>
+
+                            <button id="propertyDetailsBtn1" class="btn btn-primary w-100">
+
+                                View Details
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- আরও Property Card এখানে একই ডিজাইনে যোগ করা হবে -->
+
+              
+                <!-- Property 2 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="Villa">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">$450,000</h4>
+
+                            <h5>Modern Luxury Villa</h5>
+
+                            <p class="text-secondary">
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+                                California, USA
+                            </p>
+
+                            <ul class="list-unstyled">
+                                <li><i class="fa-solid fa-bed text-primary"></i> 5 Bedrooms</li>
+                                <li><i class="fa-solid fa-bath text-primary"></i> 4 Bathrooms</li>
+                                <li><i class="fa-solid fa-ruler-combined text-primary"></i> 3100 Sqft</li>
+                            </ul>
+
+                            <button id="propertyDetailsBtn2" class="btn btn-primary w-100">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Property 3 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="Duplex">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">$590,000</h4>
+
+                            <h5>Premium Duplex</h5>
+
+                            <p class="text-secondary">
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+                                Miami, USA
+                            </p>
+
+                            <ul class="list-unstyled">
+                                <li><i class="fa-solid fa-bed text-primary"></i> 6 Bedrooms</li>
+                                <li><i class="fa-solid fa-bath text-primary"></i> 5 Bathrooms</li>
+                                <li><i class="fa-solid fa-ruler-combined text-primary"></i> 4200 Sqft</li>
+                            </ul>
+
+                            <button id="propertyDetailsBtn3" class="btn btn-primary w-100">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Property 4 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="House">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">$280,000</h4>
+
+                            <h5>Cozy Family Home</h5>
+
+                            <p class="text-secondary">
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+                                Texas, USA
+                            </p>
+
+                            <ul class="list-unstyled">
+                                <li>3 Bedrooms</li>
+                                <li>2 Bathrooms</li>
+                                <li>1800 Sqft</li>
+                            </ul>
+
+                            <button id="propertyDetailsBtn4" class="btn btn-primary w-100">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Property 5 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="Apartment">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">$210,000</h4>
+
+                            <h5>City Apartment</h5>
+
+                            <p class="text-secondary">
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+                                Chicago, USA
+                            </p>
+
+                            <ul class="list-unstyled">
+                                <li>2 Bedrooms</li>
+                                <li>2 Bathrooms</li>
+                                <li>1400 Sqft</li>
+                            </ul>
+
+                            <button id="propertyDetailsBtn5" class="btn btn-primary w-100">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Property 6 -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card property-card shadow border-0 rounded-4 h-100">
+
+                        <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top" alt="Office">
+
+                        <div class="card-body">
+
+                            <h4 class="text-primary">$670,000</h4>
+
+                            <h5>Commercial Office</h5>
+
+                            <p class="text-secondary">
+                                <i class="fa-solid fa-location-dot text-danger"></i>
+                                Boston, USA
+                            </p>
+
+                            <ul class="list-unstyled">
+                                <li>Office Space</li>
+                                <li>Meeting Rooms</li>
+                                <li>5000 Sqft</li>
+                            </ul>
+
+                            <button id="propertyDetailsBtn6" class="btn btn-primary w-100">
+                                View Details
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+           
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+            Footer
+    ========================== -->
+
+    <footer class="bg-dark text-white text-center py-3">
+
+        <p class="mb-0">
+
+            © 2026 DreamHome Real Estate. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
